@@ -1,0 +1,14 @@
+POST http://localhost:8000/bands
+Content-Type: application/json
+
+{
+    "name": "Mezo of egypt",
+    "genre": "Electronic",
+    "albums": [
+        {
+            "title": "Tomorrow's Harvest",
+            "release_date": "2013-01-01"
+        }
+    ]
+}
+
